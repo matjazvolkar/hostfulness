@@ -169,6 +169,7 @@
   .ugotovitve li { padding: 10px clamp(12px, 2vw, 20px); border-left: 2px solid var(--gold-mid); background: var(--panel); font-size: 13.5px; }
   .opis { margin-top: clamp(14px, 2vw, 22px); padding: 12px clamp(12px, 2vw, 20px); background: var(--panel); border-top: 1px solid var(--rule-strong); font-size: 13.5px; color: var(--text-dim); }
   .opis b { color: var(--text); font-weight: 600; } .opis a { color: var(--gold-light); }
+  .pojasnilo { margin: -2px 0 8px; font-size: 12px; color: var(--text-dim); }
   .prazno { margin-top: clamp(14px, 2vw, 24px); padding: clamp(22px, 4vw, 44px) clamp(16px, 3vw, 36px); background: var(--panel); border-top: 1px solid var(--rule-strong); text-align: center; }
   .prazno .velik { font-weight: 700; font-size: clamp(20px, 2.6vw, 28px); color: var(--gold-light); }
   .prazno p { margin: 10px auto 0; max-width: 62ch; font-size: 13.5px; color: var(--text-dim); }
@@ -231,6 +232,7 @@
     </ul>
   </section><section class="blok" aria-label="Lestvica najuspešnejših reelov (organsko)">
     <h2>Lestvica najuspešnejših reelov (organsko)</h2>
+    <p class="pojasnilo">Točke 0 do 100: 60 % za oglede, 40 % za odziv na 1.000. Šteje četrtina najbolj gledanih objav.</p>
     <table class="tabela">
         <tr><th class="n">#</th><th>Objavljen</th><th>Video</th><th class="n">Ogledi</th><th class="n">× mediana</th><th class="n">Odziv / 1.000</th><th class="n">Točke</th></tr>
         <tr><td class="n">1</td><td class="dan">7. 12.</td><td><a href="https://www.facebook.com/reel/1165983595935413/" target="_blank" rel="noopener">Uroš Ambrožič pravi preprosto: v turizmu delamo takrat, ko drugi uživ…</a><small>29.802 ogledov skupaj z oglasom</small><small>že oglaševan 7. do 10. 12.</small></td><td class="n">10.701</td><td class="n">201,9</td><td class="n">7,4</td><td class="n">84</td></tr>
@@ -285,7 +287,6 @@
   </nav>
 
   <footer>
-    <p>Lestvica najuspešnejših je namenjena izbiri videov za oglase. Upošteva četrtino objav z največ ogledi in jim da točke od 0 do 100: polovico za obseg ogledov (logaritemsko, da desetkrat več ogledov šteje bistveno več kot eno mesto višje), 30 % za mesto po odzivu na 1.000 ogledov in 20 % za mesto po deljenjih na 1.000 ogledov (kjer deljenj kanal ne poroča, 60 % ogledi in 40 % odziv). Odziv objav z malo ogledi je umirjen proti povprečju kanala, da nekaj všečkov ne odloča o mestu. Visoko so videi, ki so imeli hkrati velik doseg in nadpovprečen odziv. Oznaka že oglaševan pomeni, da je bil video že uporabljen v plačanem oglasu.</p>
     <p>Ogledi po reelu so Metin števec ogledov videa (Graph API, polje views) in pri promoviranem reelu vključujejo tudi oglas, zato so mu odšteti prikazi oglasa. V tabeli zadnjih 14 dni je stolpec stran skupaj Metin dnevni števec ogledov vsebin strani, stolpec oglasi so prikazi oglasov, organsko pa je razlika (ocena). Ogledi vsebin strani so Metin dnevni števec strani, ki šteje tudi prikaze oglasov, objavljenih v imenu strani (tudi Instagram kampanjo); organski del je ocena, dobljena z odštevanjem dnevnih prikazov oglasov. Deljenj in shranjevanj organskih objav Meta brez pravice read_insights ne vrne. Zaupanje v ocene: zmerno.</p>
     <p>Vir: Meta Graph API (reeli strani), Meta Marketing API (oglasi), Postiz (dnevni števci strani).</p>
     <p><span class="nevron">Hostfulness je podcast družbe Nevron.</span></p>

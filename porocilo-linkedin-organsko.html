@@ -169,6 +169,7 @@
   .ugotovitve li { padding: 10px clamp(12px, 2vw, 20px); border-left: 2px solid var(--gold-mid); background: var(--panel); font-size: 13.5px; }
   .opis { margin-top: clamp(14px, 2vw, 22px); padding: 12px clamp(12px, 2vw, 20px); background: var(--panel); border-top: 1px solid var(--rule-strong); font-size: 13.5px; color: var(--text-dim); }
   .opis b { color: var(--text); font-weight: 600; } .opis a { color: var(--gold-light); }
+  .pojasnilo { margin: -2px 0 8px; font-size: 12px; color: var(--text-dim); }
   .prazno { margin-top: clamp(14px, 2vw, 24px); padding: clamp(22px, 4vw, 44px) clamp(16px, 3vw, 36px); background: var(--panel); border-top: 1px solid var(--rule-strong); text-align: center; }
   .prazno .velik { font-weight: 700; font-size: clamp(20px, 2.6vw, 28px); color: var(--gold-light); }
   .prazno p { margin: 10px auto 0; max-width: 62ch; font-size: 13.5px; color: var(--text-dim); }
@@ -237,6 +238,7 @@
     </ul>
   </section><section class="blok" aria-label="Lestvica najuspešnejših objav">
     <h2>Lestvica najuspešnejših objav</h2>
+    <p class="pojasnilo">Točke 0 do 100: polovica za prikaze, 30 % za odziv na 1.000, 20 % za deljenja. Šteje četrtina najbolj gledanih objav.</p>
     <table class="tabela">
         <tr><th class="n">#</th><th>Objavljen</th><th>Video</th><th class="n">Prikazi</th><th class="n">× mediana</th><th class="n">Odziv / 1.000</th><th class="n">Delj. / 1.000</th><th class="n">Točke</th></tr>
         <tr><td class="n">1</td><td class="dan">26. 11.</td><td><a href="https://www.linkedin.com/feed/update/urn:li:activity:7531613066741059585" target="_blank" rel="noopener">Gostoljubje se začne pri tem, da znaš ceniti sebe. Kdor tega ne zna, po…</a><small>Video</small></td><td class="n">221</td><td class="n">8,2</td><td class="n">113,1</td><td class="n">0,0</td><td class="n">70</td></tr>
@@ -291,7 +293,7 @@
   </nav>
 
   <footer>
-    <p>Lestvica najuspešnejših je namenjena izbiri videov za oglase. Upošteva četrtino objav z največ ogledi in jim da točke od 0 do 100: polovico za obseg ogledov (logaritemsko, da desetkrat več ogledov šteje bistveno več kot eno mesto višje), 30 % za mesto po odzivu na 1.000 ogledov in 20 % za mesto po deljenjih na 1.000 ogledov (kjer deljenj kanal ne poroča, 60 % ogledi in 40 % odziv). Odziv objav z malo ogledi je umirjen proti povprečju kanala, da nekaj všečkov ne odloča o mestu. Visoko so videi, ki so imeli hkrati velik doseg in nadpovprečen odziv. Oznaka že oglaševan pomeni, da je bil video že uporabljen v plačanem oglasu. Na LinkedInu so namesto ogledov prikazi, odziv pa so kliki, reakcije in deljenja (brez komentarjev, ker jih večino doda stran sama).</p>
+    <p>V lestvici je odziv seštevek klikov, reakcij in deljenj (brez komentarjev, ker jih večino doda stran sama).</p>
     <p>Organski in sponzorirani prikazi so iz LinkedInovega izvoza analitike strani (Updates, Followers, Visitors) za zadnjih 365 dni; podatki zamujajo do 2 dni, datumi so v UTC. Sponzorirani prikazi v tem izvozu vključujejo vse oglase z objavami strani, tudi oglas za Rokov članek, ki ni kampanja podcasta. Štete so objave strani Hostfulness, ne objave na Rokovem osebnem profilu.</p>
     <p>Vir: LinkedIn, skrbniška analitika strani Hostfulness.</p>
     <p><span class="nevron">Hostfulness je podcast družbe Nevron.</span></p>

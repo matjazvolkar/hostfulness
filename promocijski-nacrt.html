@@ -669,6 +669,7 @@
     <a href="#porocila-x">X</a>
     <a href="#porocila-spotify">Spotify</a>
     <a href="#porocila-apple">Apple</a>
+    <a href="#porocila-vsi">Skupaj</a>
   </details>
 </nav>
 
@@ -3799,6 +3800,20 @@ Rok</div>
     <iframe class="porocilo-okvir" title="Poročilo: Apple Podcasts" scrolling="no" loading="lazy" style="height: 1600px;"></iframe>
   </div>
 
+  <div class="section porocilo-kanal" id="porocila-vsi" data-kanal="vsi">
+    <div class="section-number">33</div>
+    <h2>Poročilo: vsi kanali skupaj</h2>
+    <p>Seštevek vseh kanalov: sledilci in naročniki, ogledi, odziv in poraba za oglase, s primerjavo z merili za majhne račune.</p>
+    <div class="pogledi" role="tablist" aria-label="Pogled poročila vseh kanalov">
+      <button type="button" role="tab" data-pogled="organsko">Organske objave</button>
+      <button type="button" role="tab" data-pogled="placano">Plačani oglasi</button>
+      <button type="button" role="tab" data-pogled="skupaj">Skupaj</button>
+      <span class="pogled-orodja"><a class="pogled-odpri" href="#" target="_blank" rel="noopener">Odpri samo ta pogled</a><button type="button" class="pogled-kopiraj">Kopiraj povezavo</button></span>
+    </div>
+    <p class="pogled-opis"></p>
+    <iframe class="porocilo-okvir" title="Poročilo: vsi kanali skupaj" scrolling="no" loading="lazy" style="height: 1600px;"></iframe>
+  </div>
+
   <!-- FOOTER -->
   <div style="text-align: center; padding: 3rem 48px 2rem; color: var(--white-40); font-size: 0.75rem; border-top: 1px solid rgba(255,255,255,0.08);">
     <div class="toc-logo" style="margin-bottom: 0.5rem; display: inline-block;"><span class="host">host</span><span class="fulness">fulness</span></div><br>
@@ -3877,9 +3892,14 @@ const POROCILA = {
     skupaj: { f: 'porocilo-spotify-skupaj.html', o: 'Oglasov ni bilo, zato je skupaj enako organskim objavam.' }
   },
   'apple': {
-    organsko: { f: 'porocilo-apple-organsko.html', o: 'Za zdaj samo zgornja meja iz gostovanja podcasta; Applova lastna analitika še ni prebrana.' },
+    organsko: { f: 'porocilo-apple-organsko.html', o: 'Predvajanja, poslušalci in sledilci iz Apple Podcasts Connect.' },
     placano: { f: 'porocilo-apple-placano.html', o: 'Na tem kanalu plačanih oglasov ni bilo.' },
     skupaj: { f: 'porocilo-apple-skupaj.html', o: 'Oglasov ni bilo, zato je skupaj enako organskim objavam.' }
+  },
+  'vsi': {
+    organsko: { f: 'porocilo-vsi-organsko.html', o: 'Organsko na vseh kanalih: sledilci, ogledi, odziv in primerjava z merili.' },
+    placano: { f: 'porocilo-vsi-placano.html', o: 'Vsi plačani oglasi skupaj: poraba, prikazi, ogledi videa in ocene po kanalih.' },
+    skupaj: { f: 'porocilo-vsi-skupaj.html', o: 'Organsko in plačano skupaj na vseh kanalih.' }
   }
 };
 // stara sidra (pred 10. 12. 2026) -> razdelek in pogled

@@ -169,6 +169,7 @@
   .ugotovitve li { padding: 10px clamp(12px, 2vw, 20px); border-left: 2px solid var(--gold-mid); background: var(--panel); font-size: 13.5px; }
   .opis { margin-top: clamp(14px, 2vw, 22px); padding: 12px clamp(12px, 2vw, 20px); background: var(--panel); border-top: 1px solid var(--rule-strong); font-size: 13.5px; color: var(--text-dim); }
   .opis b { color: var(--text); font-weight: 600; } .opis a { color: var(--gold-light); }
+  .pojasnilo { margin: -2px 0 8px; font-size: 12px; color: var(--text-dim); }
   .prazno { margin-top: clamp(14px, 2vw, 24px); padding: clamp(22px, 4vw, 44px) clamp(16px, 3vw, 36px); background: var(--panel); border-top: 1px solid var(--rule-strong); text-align: center; }
   .prazno .velik { font-weight: 700; font-size: clamp(20px, 2.6vw, 28px); color: var(--gold-light); }
   .prazno p { margin: 10px auto 0; max-width: 62ch; font-size: 13.5px; color: var(--text-dim); }
@@ -237,6 +238,7 @@
     </ul>
   </section><section class="blok" aria-label="Lestvica najuspešnejših videov">
     <h2>Lestvica najuspešnejših videov</h2>
+    <p class="pojasnilo">Točke 0 do 100: polovica za oglede, 30 % za odziv na 1.000, 20 % za deljenja. Šteje četrtina najbolj gledanih objav.</p>
     <table class="tabela">
         <tr><th class="n">#</th><th>Objavljen</th><th>Video</th><th class="n">Ogledi</th><th class="n">× mediana</th><th class="n">Odziv / 1.000</th><th class="n">Delj. / 1.000</th><th class="n">Točke</th></tr>
         <tr><td class="n">1</td><td class="dan">8. 9.</td><td><a href="https://www.tiktok.com/@hostfulness/video/7683210778136087840" target="_blank" rel="noopener">Devet sob, dve Michelinovi zvezdici, sezona traja tri mesece. K…</a></td><td class="n">12.831</td><td class="n">41,5</td><td class="n">12,3</td><td class="n">2,4</td><td class="n">86</td></tr>
@@ -267,7 +269,6 @@
   </nav>
 
   <footer>
-    <p>Lestvica najuspešnejših je namenjena izbiri videov za oglase. Upošteva četrtino objav z največ ogledi in jim da točke od 0 do 100: polovico za obseg ogledov (logaritemsko, da desetkrat več ogledov šteje bistveno več kot eno mesto višje), 30 % za mesto po odzivu na 1.000 ogledov in 20 % za mesto po deljenjih na 1.000 ogledov (kjer deljenj kanal ne poroča, 60 % ogledi in 40 % odziv). Odziv objav z malo ogledi je umirjen proti povprečju kanala, da nekaj všečkov ne odloča o mestu. Visoko so videi, ki so imeli hkrati velik doseg in nadpovprečen odziv. Oznaka že oglaševan pomeni, da je bil video že uporabljen v plačanem oglasu.</p>
     <p>Stolpec vse objave sešteva števce po objavah iz TikTok Studia (130 objav). Stolpec zadnjih 28 dni je TikTokova dnevna analitika računa in šteje vse oglede v tem času, ne glede na to, kdaj je bil video objavljen. Vsi ogledi so organski, plačanih oglasov na TikToku ni bilo.</p>
     <p>Vir: TikTok Studio (analitika računa @hostfulness).</p>
     <p><span class="nevron">Hostfulness je podcast družbe Nevron.</span></p>
