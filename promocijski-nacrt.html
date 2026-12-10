@@ -639,6 +639,7 @@
     <a href="#porocila-linkedin-oglasi">LinkedIn oglasi</a>
     <a href="#porocila-projekcija-ig">Projekcija rezultatov Instagram</a>
     <a href="#porocila-youtube">YouTube epizode</a>
+    <a href="#porocila-facebook">Facebook testni oglas</a>
   </details>
 </nav>
 
@@ -3656,8 +3657,15 @@ Rok</div>
   <div class="section" id="porocila-youtube">
     <div class="section-number">27</div>
     <h2>Poročilo: YouTube epizode</h2>
-    <p>Trenutni rezultati epizod podcasta na YouTubu: ure gledanja, ogledi, viri gledalcev in najbolj gledane epizode. Stanje 18. 11. 2026, številke do 16. 11.</p>
+    <p>Trenutni rezultati epizod podcasta na YouTubu: ure gledanja, ogledi, viri gledalcev in najbolj gledane epizode. Stanje 10. 12. 2026, številke do 8. 12.</p>
     <iframe id="yt-porocilo" src="youtube-porocilo.html?d=0" onload="if(!this.dataset.svez){this.dataset.svez='1';var d=new Date();this.src='youtube-porocilo.html?d='+d.getFullYear()+(d.getMonth()+101)+(d.getDate()+100)+d.getHours();}" title="Poročilo YouTube epizod" scrolling="no" style="width: 100%; height: 2300px; border: 0; border-radius: 12px; display: block; margin-top: 1.2rem; background: #000;"></iframe>
+  </div>
+
+  <div class="section" id="porocila-facebook">
+    <div class="section-number">28</div>
+    <h2>Poročilo: Facebook testni oglas</h2>
+    <p>Testna kampanja na Facebooku z reelom Uroša Ambrožiča (S1E12), 7. do 10. 12. 2026, 7 € na dan: poraba, prikazi, ogledi do konca, publika in primerjava z Instagram oglasi. Kampanja je ustavljena; stanje 10. 12. 2026.</p>
+    <iframe id="fb-porocilo" src="facebook-oglasi-porocilo.html?d=0" onload="if(!this.dataset.svez){this.dataset.svez='1';var d=new Date();this.src='facebook-oglasi-porocilo.html?d='+d.getFullYear()+(d.getMonth()+101)+(d.getDate()+100)+d.getHours();}" title="Poročilo Facebook testnega oglasa" scrolling="no" style="width: 100%; height: 2600px; border: 0; border-radius: 12px; display: block; margin-top: 1.2rem; background: #000;"></iframe>
   </div>
 
   <!-- FOOTER -->
@@ -3692,7 +3700,7 @@ tocGroups.forEach(g => g.addEventListener('toggle', () => {
 const zacetna = document.querySelector('.toc a[href="' + location.hash + '"]');
 odpriSkupino(zacetna ? zacetna.closest('.toc-group') : tocGroups[0]);
 
-// ---- Vgrajene strani (razdelki 22 do 27): visina po vsebini, sidra premikajo nacrt ----
+// ---- Vgrajene strani (razdelki 22 do 28): visina po vsebini, sidra premikajo nacrt ----
 const vgrajene = [
   { okvir: document.getElementById('ig-porocilo'), vsebina: '.page' },
   { okvir: document.getElementById('ig-strategija'), vsebina: '.wrap' },
@@ -3700,6 +3708,7 @@ const vgrajene = [
   { okvir: document.getElementById('li-porocilo'), vsebina: '.page' },
   { okvir: document.getElementById('ig-projekcija'), vsebina: '.page' },
   { okvir: document.getElementById('yt-porocilo'), vsebina: '.page' },
+  { okvir: document.getElementById('fb-porocilo'), vsebina: '.page' },
 ].filter(v => v.okvir);
 function prilagodiVisino() {
   vgrajene.forEach(({ okvir, vsebina }) => {
