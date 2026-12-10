@@ -4,7 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
-<title>Hostfulness — Promocijski načrt</title>
+<title>Hostfulness: Promocijski načrt</title>
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
 
@@ -584,6 +587,25 @@
     /* Cards need breathing room */
     .card { padding: 1rem; }
   }
+
+  /* ---- Porocila po kanalih: preklopnik pogledov (10. 12. 2026) ---- */
+  .pogledi { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 1.1rem; }
+  .pogledi button[data-pogled] { font: inherit; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.04em; padding: 0.55rem 1.1rem; border-radius: 999px;
+    border: 1px solid var(--white-15); background: var(--white-04); color: var(--white-70); cursor: pointer; transition: background 0.15s, color 0.15s, border-color 0.15s; }
+  .pogledi button[data-pogled]:hover { color: var(--gold-light); border-color: var(--gold-muted); }
+  .pogledi button[data-pogled].aktiven { background: var(--gold-gradient); color: #101830; border-color: transparent; }
+  .pogledi button:focus-visible, .pogledi a:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 2px; }
+  .pogledi .pogled-orodja { margin-left: auto; display: flex; gap: 1rem; align-items: center; }
+  .pogledi .pogled-orodja a, .pogledi .pogled-kopiraj { color: var(--gold-light); background: none; border: 0; border-bottom: 1px solid rgba(222, 186, 146, 0.4);
+    padding: 0 0 1px; font: inherit; font-size: 0.75rem; cursor: pointer; text-decoration: none; }
+  .pogledi .pogled-orodja a:hover, .pogledi .pogled-kopiraj:hover { color: var(--white); }
+  .section p.pogled-opis { margin-top: 0.7rem; font-size: 0.85rem; color: var(--white-50); }
+  .porocilo-okvir, .porocilo-okvir-dodatno, .vgrajena { width: 100%; border: 0; border-radius: 12px; display: block; margin-top: 1.2rem; background: #000; }
+  .porocilo-okvir-dodatno[hidden] { display: none; }
+  .sidro { display: block; height: 0; }
+  @media (max-width: 600px) { .pogledi .pogled-orodja { margin-left: 0; width: 100%; } .pogledi button[data-pogled] { flex: 1 1 auto; padding: 0.55rem 0.7rem; }
+    .porocilo-okvir, .porocilo-okvir-dodatno, .vgrajena { border-radius: 8px; } }
+  @media (prefers-reduced-motion: reduce) { .pogledi button[data-pogled] { transition: none; } }
 </style>
 </head>
 <body>
@@ -632,14 +654,20 @@
     <a href="#donts">Česa NE počnemo</a>
   </details>
   <details class="toc-group">
+    <summary class="toc-section-label">Strategije oglasov</summary>
+    <a href="#strategija-instagram">Instagram oglasi</a>
+  </details>
+  <details class="toc-group">
     <summary class="toc-section-label">Poročila</summary>
-    <a href="#porocila-instagram">Instagram oglasi</a>
-    <a href="#porocila-strategija">Strategija IG oglasov</a>
-    <a href="#porocila-linkedin">LinkedIn kampanja</a>
-    <a href="#porocila-linkedin-oglasi">LinkedIn oglasi</a>
-    <a href="#porocila-projekcija-ig">Projekcija rezultatov Instagram</a>
-    <a href="#porocila-youtube">YouTube epizode</a>
-    <a href="#porocila-facebook">Facebook testni oglas</a>
+    <a href="#porocila-instagram">Instagram</a>
+    <a href="#porocila-facebook">Facebook</a>
+    <a href="#porocila-linkedin">LinkedIn</a>
+    <a href="#porocila-youtube-epizode">YouTube cele epizode</a>
+    <a href="#porocila-youtube-kratki">YouTube kratki videi</a>
+    <a href="#porocila-tiktok">TikTok</a>
+    <a href="#porocila-x">X</a>
+    <a href="#porocila-spotify">Spotify</a>
+    <a href="#porocila-apple">Apple</a>
   </details>
 </nav>
 
@@ -690,8 +718,8 @@
             <tr><td><strong>YouTube epizode</strong></td><td>14 epizod, 7.623 ogledov, mediana 487 na epizodo; največ S1E11 Goršič (1.300)</td></tr>
             <tr><td><strong>YouTube Shorts</strong></td><td>214 shortsov, 58.056 ogledov, mediana 199; 83 naročnikov kanala</td></tr>
             <tr><td><strong>Instagram</strong></td><td>255 sledilcev, 56 reelov, 51.500 ogledov (Insights 6. 10.); 77 % sledenj iz treh reelov z 8. 9.; od 1. 10. ni novih reelov</td></tr>
-            <tr><td><strong>LinkedIn oglasi</strong></td><td>video kampanja 25. 9. do 18. 10.: 378 €, 22.427 prikazov, 9.153 ogledov videa, doseg 7.947; <a href="#porocila-linkedin-oglasi" style="color: var(--gold-light);">dnevno poročilo</a> (Rokovi članki Hospitality Abundance so ločena, osebna znamka: <a href="https://matjazvolkar.github.io/hospitality-abundance-linkedin/" style="color: var(--gold-light);">poročilo</a>)</td></tr>
-            <tr><td><strong>Instagram oglasi</strong></td><td>vklopljeni 20. 10.; 22. 10. do 21. 11., 200 €, 4 reeli; <a href="#porocila-instagram" style="color: var(--gold-light);">tedensko poročilo</a></td></tr>
+            <tr><td><strong>LinkedIn oglasi</strong></td><td>video kampanja 25. 9. do 18. 10.: 378 €, 22.427 prikazov, 9.153 ogledov videa, doseg 7.947; <a href="#porocila-linkedin" data-pogled="placano" style="color: var(--gold-light);">dnevno poročilo</a> (Rokovi članki Hospitality Abundance so ločena, osebna znamka: <a href="https://matjazvolkar.github.io/hospitality-abundance-linkedin/" style="color: var(--gold-light);">poročilo</a>)</td></tr>
+            <tr><td><strong>Instagram oglasi</strong></td><td>vklopljeni 20. 10.; 22. 10. do 21. 11., 200 €, 4 reeli; <a href="#porocila-instagram" data-pogled="placano" style="color: var(--gold-light);">poročilo</a></td></tr>
           </tbody>
         </table>
         <div class="callout">
@@ -1246,7 +1274,7 @@ Sproščeni pogovori z globljim podtonom.</div>
 
     <div class="callout" style="margin: 1.2rem 0;">
       <div class="callout-title">Stanje 20. 10. 2026</div>
-      <p>255 sledilcev, 56 reelov, 51.500 ogledov, okoli 80 % od ljudi, ki računu ne sledijo. Trije reeli z 8. 9. (konkretna številka in poslovni paradoks v prvem stavku, na primer "Devet sob, dve Michelinovi zvezdici") so prinesli 77 % vseh sledenj; Rokove samostojne misli ostanejo pri ~260 ogledih. Deljenja so zgoščena: 140 na 52 reelih z Insights, od tega 73 na reelu z Michelinovimi zvezdicami; 32 reelov nima nobenega. Od 1. 10. ni bilo novega reela. Naslovnice z napisi so urejene, povezava v biu je hostfulness.com. Plačani oglasi tečejo od 22. 10.: <a href="#porocila-instagram" style="color: var(--gold-light);">tedensko poročilo</a>.</p>
+      <p>255 sledilcev, 56 reelov, 51.500 ogledov, okoli 80 % od ljudi, ki računu ne sledijo. Trije reeli z 8. 9. (konkretna številka in poslovni paradoks v prvem stavku, na primer "Devet sob, dve Michelinovi zvezdici") so prinesli 77 % vseh sledenj; Rokove samostojne misli ostanejo pri ~260 ogledih. Deljenja so zgoščena: 140 na 52 reelih z Insights, od tega 73 na reelu z Michelinovimi zvezdicami; 32 reelov nima nobenega. Od 1. 10. ni bilo novega reela. Naslovnice z napisi so urejene, povezava v biu je hostfulness.com. Plačani oglasi tečejo od 22. 10.: <a href="#porocila-instagram" data-pogled="placano" style="color: var(--gold-light);">poročilo</a>.</p>
     </div>
 
     <div style="display: grid; grid-template-columns: 1.6fr 1fr; gap: 32px; align-items: start;">
@@ -1835,7 +1863,7 @@ Kaj ga je pripeljalo do tega: po dveh desetletjih opazovanja industrije od zunaj
       <div class="callout-title">Stanje 20. 10. 2026: plačana promocija teče</div>
       <p>Pogoj iz izhodiščnega načrta (8 do 10 epizod) je izpolnjen, objavljenih je 14.</p>
       <p style="margin-top: 0.6rem;"><strong>LinkedIn:</strong> od 25. 9., video izrezki, publika okoli 26.000 ljudi iz slovenskega hotelirstva, gostinstva in turizma. Do 6. 10.: 178 €, 20.142 prikazov, okoli 2.600 ljudi iz publike si je ogledalo vsaj en video. Besedilo oglasov je v angleščini, ker LinkedIn slovenščine ne podpira.</p>
-      <p style="margin-top: 0.6rem;"><strong>Instagram:</strong> vklopljeni 20. 10., prvi del od 22. 10. do 21. 11. z omejitvijo 200 € (skupaj 600 € v 90 dneh). Cilj ogledi do konca (ThruPlay), Slovenija, 18 do 65 let, Reels in Stories, štirje najboljši reeli. Drugi del: partnership oglasi z gosti. Številke se osvežijo vsak ponedeljek: <a href="#porocila-instagram" style="color: var(--gold-light);">poročilo Instagram oglasov</a>.</p>
+      <p style="margin-top: 0.6rem;"><strong>Instagram:</strong> vklopljeni 20. 10., prvi del od 22. 10. do 21. 11. z omejitvijo 200 € (skupaj 600 € v 90 dneh). Cilj ogledi do konca (ThruPlay), Slovenija, 18 do 65 let, Reels in Stories, štirje najboljši reeli. Drugi del: partnership oglasi z gosti. Rezultati prvega dela: <a href="#porocila-instagram" data-pogled="placano" style="color: var(--gold-light);">poročilo Instagram oglasov</a>.</p>
     </div>
 
     <p><strong>Izhodiščni načrt (april 2026):</strong></p>
@@ -3618,54 +3646,149 @@ Rok</div>
 
   <hr class="divider">
 
-  <!-- ============ 22. POROČILA ============ -->
-  <div class="section" id="porocila-instagram">
+  <!-- ============ 22. STRATEGIJE OGLASOV ============ -->
+  <div class="section" id="strategija-instagram">
+    <span class="sidro" id="porocila-strategija"></span>
     <div class="section-number">22</div>
-    <h2>Poročilo: Instagram oglasi</h2>
-    <p>Organsko stanje računa @hostfulness in rezultati plačanih oglasov na Instagramu. Številke se osvežijo vsak ponedeljek ob 7.30.</p>
-    <iframe id="ig-porocilo" src="instagram-oglasi-porocilo.html" title="Poročilo Instagram oglasov" scrolling="no" style="width: 100%; height: 1500px; border: 0; border-radius: 12px; display: block; margin-top: 1.2rem; background: #000;"></iframe>
-  </div>
-
-  <div class="section" id="porocila-strategija">
-    <div class="section-number">23</div>
     <h2>Strategija: Instagram oglasi</h2>
-    <p>Analiza računa @hostfulness in strategija plačljivega oglaševanja (6. 10. 2026, popravek deljenj 20. 10.). Odločitve iz 14. 10. so v njenem poglavju 13, sprotni rezultati v razdelku 22.</p>
-    <iframe id="ig-strategija" src="instagram-oglasi-strategija.html" title="Strategija Instagram oglasov" scrolling="no" style="width: 100%; height: 3000px; border: 0; border-radius: 12px; display: block; margin-top: 1.2rem; background: #0b1120;"></iframe>
+    <p>Analiza računa @hostfulness in strategija plačljivega oglaševanja (6. 10. 2026, popravek deljenj 20. 10.). Odločitve iz 14. 10. so v njenem poglavju 13, sprotni rezultati v poročilu <a href="#porocila-instagram" data-pogled="placano" style="color: var(--gold-light);">Instagram, plačani oglasi</a>. Na koncu je projekcija rezultatov za 90 dni oglasov.</p>
+    <iframe id="ig-strategija" class="vgrajena" data-vsebina=".wrap" src="instagram-oglasi-strategija.html" title="Strategija Instagram oglasov" scrolling="no" style="height: 3000px; background: #0b1120;"></iframe>
+    <span class="sidro" id="porocila-projekcija-ig"></span>
+    <h3 style="margin-top: 2.4rem;">Projekcija rezultatov Instagram</h3>
+    <p>Organsko stanje reelov in napoved za 90 dni plačanih oglasov od 22. 10. 2026 (200 € na mesec), kot je bila narejena pred zagonom.</p>
+    <iframe id="ig-projekcija" class="vgrajena" src="instagram-projekcija.html" title="Projekcija rezultatov Instagram" scrolling="no" loading="lazy" style="height: 1800px; background: #000126;"></iframe>
   </div>
 
-  <div class="section" id="porocila-linkedin">
+  <hr class="divider">
+
+  <!-- ============ 23 do 31. POROČILA PO KANALIH ============ -->
+  <div class="section porocilo-kanal" id="porocila-instagram" data-kanal="instagram">
+    <div class="section-number">23</div>
+    <h2>Poročilo: Instagram</h2>
+    <p>Reeli računa @hostfulness, plačani oglasi od 22. 10. do 21. 11. 2026 in oboje skupaj.</p>
+    <div class="pogledi" role="tablist" aria-label="Pogled poročila Instagram">
+      <button type="button" role="tab" data-pogled="organsko">Organske objave</button>
+      <button type="button" role="tab" data-pogled="placano">Plačani oglasi</button>
+      <button type="button" role="tab" data-pogled="skupaj">Skupaj</button>
+      <span class="pogled-orodja"><a class="pogled-odpri" href="#" target="_blank" rel="noopener">Odpri samo ta pogled</a><button type="button" class="pogled-kopiraj">Kopiraj povezavo</button></span>
+    </div>
+    <p class="pogled-opis"></p>
+    <iframe class="porocilo-okvir" title="Poročilo: Instagram" scrolling="no" loading="lazy" style="height: 1600px;"></iframe>
+  </div>
+
+  <div class="section porocilo-kanal" id="porocila-facebook" data-kanal="facebook">
     <div class="section-number">24</div>
-    <h2>Poročilo: LinkedIn kampanja</h2>
-    <p>Video kampanja Hostfulness na LinkedInu za 26.000 ljudi iz slovenskega hotelirstva in gostinstva, 25. 9. do 18. 10. 2026: napoved, stanje 6. 10. in dejanski rezultat ob koncu.</p>
-    <iframe id="li-kampanja" src="linkedin-kampanja-porocilo.html" title="Poročilo LinkedIn kampanje" scrolling="no" style="width: 100%; height: 1800px; border: 0; border-radius: 12px; display: block; margin-top: 1.2rem; background: #000126;"></iframe>
+    <h2>Poročilo: Facebook</h2>
+    <p>Reeli na Facebook strani Hostfulness, testni oglas z reelom Uroša Ambrožiča (7. do 10. 12. 2026) in oboje skupaj.</p>
+    <div class="pogledi" role="tablist" aria-label="Pogled poročila Facebook">
+      <button type="button" role="tab" data-pogled="organsko">Organske objave</button>
+      <button type="button" role="tab" data-pogled="placano">Plačani oglasi</button>
+      <button type="button" role="tab" data-pogled="skupaj">Skupaj</button>
+      <span class="pogled-orodja"><a class="pogled-odpri" href="#" target="_blank" rel="noopener">Odpri samo ta pogled</a><button type="button" class="pogled-kopiraj">Kopiraj povezavo</button></span>
+    </div>
+    <p class="pogled-opis"></p>
+    <iframe class="porocilo-okvir" title="Poročilo: Facebook" scrolling="no" loading="lazy" style="height: 1600px;"></iframe>
   </div>
 
-  <div class="section" id="porocila-linkedin-oglasi">
+  <div class="section porocilo-kanal" id="porocila-linkedin" data-kanal="linkedin">
+    <span class="sidro" id="porocila-linkedin-oglasi"></span>
     <div class="section-number">25</div>
-    <h2>Poročilo: LinkedIn oglasi</h2>
-    <p>Kampanje podcasta Hostfulness na LinkedInu: skupaj od 25. 9. 2026 in zadnji teden, po kampanjah in oglasih. Številke se osvežijo vsak dan ob 8.20. Oglasi za Rokove članke Hospitality Abundance so osebna znamka Roka Kokalja in imajo <a href="https://matjazvolkar.github.io/hospitality-abundance-linkedin/" style="color: var(--gold-light);">ločeno poročilo</a>.</p>
-    <iframe id="li-porocilo" src="linkedin-oglasi-porocilo.html?d=0" onload="if(!this.dataset.svez){this.dataset.svez='1';var d=new Date();this.src='linkedin-oglasi-porocilo.html?d='+d.getFullYear()+(d.getMonth()+101)+(d.getDate()+100)+d.getHours();}" title="Poročilo LinkedIn oglasov" scrolling="no" style="width: 100%; height: 2400px; border: 0; border-radius: 12px; display: block; margin-top: 1.2rem; background: #000;"></iframe>
+    <h2>Poročilo: LinkedIn</h2>
+    <p>Objave strani Hostfulness na LinkedInu, kampanje podcasta in oboje skupaj. Oglasi za Rokove članke Hospitality Abundance so osebna znamka Roka Kokalja in imajo <a href="https://matjazvolkar.github.io/hospitality-abundance-linkedin/" style="color: var(--gold-light);">ločeno poročilo</a>.</p>
+    <div class="pogledi" role="tablist" aria-label="Pogled poročila LinkedIn">
+      <button type="button" role="tab" data-pogled="organsko">Organske objave</button>
+      <button type="button" role="tab" data-pogled="placano">Plačani oglasi</button>
+      <button type="button" role="tab" data-pogled="skupaj">Skupaj</button>
+      <span class="pogled-orodja"><a class="pogled-odpri" href="#" target="_blank" rel="noopener">Odpri samo ta pogled</a><button type="button" class="pogled-kopiraj">Kopiraj povezavo</button></span>
+    </div>
+    <p class="pogled-opis"></p>
+    <iframe class="porocilo-okvir" title="Poročilo: LinkedIn" scrolling="no" loading="lazy" style="height: 1600px;"></iframe>
+    <iframe class="porocilo-okvir-dodatno" title="Poročilo LinkedIn kampanje: napoved in rezultat" scrolling="no" loading="lazy" hidden style="height: 1800px; background: #000126;"></iframe>
   </div>
 
-  <div class="section" id="porocila-projekcija-ig">
+  <div class="section porocilo-kanal" id="porocila-youtube-epizode" data-kanal="youtube-epizode">
+    <span class="sidro" id="porocila-youtube"></span>
     <div class="section-number">26</div>
-    <h2>Projekcija rezultatov Instagram</h2>
-    <p>Organsko stanje reelov in napoved za 90 dni plačanih oglasov od 22. 10. 2026 (200 € na mesec).</p>
-    <iframe id="ig-projekcija" src="instagram-projekcija.html" title="Projekcija rezultatov Instagram" scrolling="no" style="width: 100%; height: 1800px; border: 0; border-radius: 12px; display: block; margin-top: 1.2rem; background: #000126;"></iframe>
+    <h2>Poročilo: YouTube cele epizode</h2>
+    <p>Epizode podcasta na YouTubu: ure gledanja, ogledi, viri gledalcev in najbolj gledane epizode.</p>
+    <div class="pogledi" role="tablist" aria-label="Pogled poročila YouTube cele epizode">
+      <button type="button" role="tab" data-pogled="organsko">Organske objave</button>
+      <button type="button" role="tab" data-pogled="placano">Plačani oglasi</button>
+      <button type="button" role="tab" data-pogled="skupaj">Skupaj</button>
+      <span class="pogled-orodja"><a class="pogled-odpri" href="#" target="_blank" rel="noopener">Odpri samo ta pogled</a><button type="button" class="pogled-kopiraj">Kopiraj povezavo</button></span>
+    </div>
+    <p class="pogled-opis"></p>
+    <iframe class="porocilo-okvir" title="Poročilo: YouTube cele epizode" scrolling="no" loading="lazy" style="height: 1600px;"></iframe>
   </div>
 
-  <div class="section" id="porocila-youtube">
+  <div class="section porocilo-kanal" id="porocila-youtube-kratki" data-kanal="youtube-kratki">
     <div class="section-number">27</div>
-    <h2>Poročilo: YouTube epizode</h2>
-    <p>Trenutni rezultati epizod podcasta na YouTubu: ure gledanja, ogledi, viri gledalcev in najbolj gledane epizode. Stanje 10. 12. 2026, številke do 8. 12.</p>
-    <iframe id="yt-porocilo" src="youtube-porocilo.html?d=0" onload="if(!this.dataset.svez){this.dataset.svez='1';var d=new Date();this.src='youtube-porocilo.html?d='+d.getFullYear()+(d.getMonth()+101)+(d.getDate()+100)+d.getHours();}" title="Poročilo YouTube epizod" scrolling="no" style="width: 100%; height: 2300px; border: 0; border-radius: 12px; display: block; margin-top: 1.2rem; background: #000;"></iframe>
+    <h2>Poročilo: YouTube kratki videi</h2>
+    <p>Kratki izrezi iz epizod (Shorts) na istem kanalu: ogledi, čas gledanja, novi naročniki in prehodi na cele epizode.</p>
+    <div class="pogledi" role="tablist" aria-label="Pogled poročila YouTube kratki videi">
+      <button type="button" role="tab" data-pogled="organsko">Organske objave</button>
+      <button type="button" role="tab" data-pogled="placano">Plačani oglasi</button>
+      <button type="button" role="tab" data-pogled="skupaj">Skupaj</button>
+      <span class="pogled-orodja"><a class="pogled-odpri" href="#" target="_blank" rel="noopener">Odpri samo ta pogled</a><button type="button" class="pogled-kopiraj">Kopiraj povezavo</button></span>
+    </div>
+    <p class="pogled-opis"></p>
+    <iframe class="porocilo-okvir" title="Poročilo: YouTube kratki videi" scrolling="no" loading="lazy" style="height: 1600px;"></iframe>
   </div>
 
-  <div class="section" id="porocila-facebook">
+  <div class="section porocilo-kanal" id="porocila-tiktok" data-kanal="tiktok">
     <div class="section-number">28</div>
-    <h2>Poročilo: Facebook testni oglas</h2>
-    <p>Testna kampanja na Facebooku z reelom Uroša Ambrožiča (S1E12), 7. do 10. 12. 2026, 7 € na dan: poraba, prikazi, ogledi do konca, publika in primerjava z Instagram oglasi. Kampanja je ustavljena; stanje 10. 12. 2026.</p>
-    <iframe id="fb-porocilo" src="facebook-oglasi-porocilo.html?d=0" onload="if(!this.dataset.svez){this.dataset.svez='1';var d=new Date();this.src='facebook-oglasi-porocilo.html?d='+d.getFullYear()+(d.getMonth()+101)+(d.getDate()+100)+d.getHours();}" title="Poročilo Facebook testnega oglasa" scrolling="no" style="width: 100%; height: 2600px; border: 0; border-radius: 12px; display: block; margin-top: 1.2rem; background: #000;"></iframe>
+    <h2>Poročilo: TikTok</h2>
+    <p>Kratki videi na računu @hostfulness: ogledi, sledilci, odziv in najbolj gledane objave.</p>
+    <div class="pogledi" role="tablist" aria-label="Pogled poročila TikTok">
+      <button type="button" role="tab" data-pogled="organsko">Organske objave</button>
+      <button type="button" role="tab" data-pogled="placano">Plačani oglasi</button>
+      <button type="button" role="tab" data-pogled="skupaj">Skupaj</button>
+      <span class="pogled-orodja"><a class="pogled-odpri" href="#" target="_blank" rel="noopener">Odpri samo ta pogled</a><button type="button" class="pogled-kopiraj">Kopiraj povezavo</button></span>
+    </div>
+    <p class="pogled-opis"></p>
+    <iframe class="porocilo-okvir" title="Poročilo: TikTok" scrolling="no" loading="lazy" style="height: 1600px;"></iframe>
+  </div>
+
+  <div class="section porocilo-kanal" id="porocila-x" data-kanal="x">
+    <div class="section-number">29</div>
+    <h2>Poročilo: X</h2>
+    <p>Objave računa @hostfulness na X.</p>
+    <div class="pogledi" role="tablist" aria-label="Pogled poročila X">
+      <button type="button" role="tab" data-pogled="organsko">Organske objave</button>
+      <button type="button" role="tab" data-pogled="placano">Plačani oglasi</button>
+      <button type="button" role="tab" data-pogled="skupaj">Skupaj</button>
+      <span class="pogled-orodja"><a class="pogled-odpri" href="#" target="_blank" rel="noopener">Odpri samo ta pogled</a><button type="button" class="pogled-kopiraj">Kopiraj povezavo</button></span>
+    </div>
+    <p class="pogled-opis"></p>
+    <iframe class="porocilo-okvir" title="Poročilo: X" scrolling="no" loading="lazy" style="height: 1600px;"></iframe>
+  </div>
+
+  <div class="section porocilo-kanal" id="porocila-spotify" data-kanal="spotify">
+    <div class="section-number">30</div>
+    <h2>Poročilo: Spotify</h2>
+    <p>Avdio podcast na Spotifyju in v drugih aplikacijah prek RSS: predvajanja, sledilci, čas poslušanja in epizode.</p>
+    <div class="pogledi" role="tablist" aria-label="Pogled poročila Spotify">
+      <button type="button" role="tab" data-pogled="organsko">Organske objave</button>
+      <button type="button" role="tab" data-pogled="placano">Plačani oglasi</button>
+      <button type="button" role="tab" data-pogled="skupaj">Skupaj</button>
+      <span class="pogled-orodja"><a class="pogled-odpri" href="#" target="_blank" rel="noopener">Odpri samo ta pogled</a><button type="button" class="pogled-kopiraj">Kopiraj povezavo</button></span>
+    </div>
+    <p class="pogled-opis"></p>
+    <iframe class="porocilo-okvir" title="Poročilo: Spotify" scrolling="no" loading="lazy" style="height: 1600px;"></iframe>
+  </div>
+
+  <div class="section porocilo-kanal" id="porocila-apple" data-kanal="apple">
+    <div class="section-number">31</div>
+    <h2>Poročilo: Apple Podcasts</h2>
+    <p>Podcast v Apple Podcasts.</p>
+    <div class="pogledi" role="tablist" aria-label="Pogled poročila Apple Podcasts">
+      <button type="button" role="tab" data-pogled="organsko">Organske objave</button>
+      <button type="button" role="tab" data-pogled="placano">Plačani oglasi</button>
+      <button type="button" role="tab" data-pogled="skupaj">Skupaj</button>
+      <span class="pogled-orodja"><a class="pogled-odpri" href="#" target="_blank" rel="noopener">Odpri samo ta pogled</a><button type="button" class="pogled-kopiraj">Kopiraj povezavo</button></span>
+    </div>
+    <p class="pogled-opis"></p>
+    <iframe class="porocilo-okvir" title="Poročilo: Apple Podcasts" scrolling="no" loading="lazy" style="height: 1600px;"></iframe>
   </div>
 
   <!-- FOOTER -->
@@ -3697,19 +3820,114 @@ function odpriSkupino(g) {
 tocGroups.forEach(g => g.addEventListener('toggle', () => {
   if (g.open) tocGroups.forEach(o => { if (o !== g && o.open) o.open = false; });
 }));
-const zacetna = document.querySelector('.toc a[href="' + location.hash + '"]');
+const sidroCilj = location.hash ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
+const sidroSekcija = sidroCilj ? sidroCilj.closest('.section') : null;
+const zacetna = sidroSekcija ? document.querySelector('.toc a[href="#' + sidroSekcija.id + '"]') : null;
 odpriSkupino(zacetna ? zacetna.closest('.toc-group') : tocGroups[0]);
 
-// ---- Vgrajene strani (razdelki 22 do 28): visina po vsebini, sidra premikajo nacrt ----
-const vgrajene = [
-  { okvir: document.getElementById('ig-porocilo'), vsebina: '.page' },
-  { okvir: document.getElementById('ig-strategija'), vsebina: '.wrap' },
-  { okvir: document.getElementById('li-kampanja'), vsebina: '.page' },
-  { okvir: document.getElementById('li-porocilo'), vsebina: '.page' },
-  { okvir: document.getElementById('ig-projekcija'), vsebina: '.page' },
-  { okvir: document.getElementById('yt-porocilo'), vsebina: '.page' },
-  { okvir: document.getElementById('fb-porocilo'), vsebina: '.page' },
-].filter(v => v.okvir);
+// ---- Porocila po kanalih: preklopnik pogledov (organsko / placano / skupaj) ----
+// Povezava na pogled v nacrtu: ?pogled=placano#porocila-linkedin. Samostojna stran pogleda je datoteka iz zemljevida.
+const POROCILA = {
+  'instagram': {
+    organsko: { f: 'porocilo-instagram-organsko.html', o: 'Organski ogledi, doseg in odziv vseh reelov računa @hostfulness.' },
+    placano: { f: 'porocilo-instagram-placano.html', o: 'Plačani oglasi 22. 10. do 21. 11. 2026 z oceno uspešnosti od 1 do 10.' },
+    skupaj: { f: 'porocilo-instagram-skupaj.html', o: 'Organsko in plačano drug ob drugem ter vsota tega, kar se sešteva.' }
+  },
+  'facebook': {
+    organsko: { f: 'porocilo-facebook-organsko.html', o: 'Organski ogledi in odziv reelov na Facebook strani Hostfulness.' },
+    placano: { f: 'facebook-oglasi-porocilo.html', o: 'Testni oglas z reelom Uroša Ambrožiča, 7. do 10. 12. 2026, z oceno uspešnosti. Kampanja je ustavljena.' },
+    skupaj: { f: 'porocilo-facebook-skupaj.html', o: 'Organsko in plačano drug ob drugem ter vsota tega, kar se sešteva.' }
+  },
+  'linkedin': {
+    organsko: { f: 'porocilo-linkedin-organsko.html', o: 'Organske objave strani Hostfulness: prikazi, odziv, sledilci in kdo so. Zadnjih 365 dni.' },
+    placano: { f: 'linkedin-oglasi-porocilo.html', o: 'Kampanje podcasta na LinkedInu z oceno uspešnosti; številke se osvežijo vsak dan ob 8.20. Pod poročilom sta napoved in rezultat video kampanje 25. 9. do 18. 10. 2026.', dodatno: 'linkedin-kampanja-porocilo.html' },
+    skupaj: { f: 'porocilo-linkedin-skupaj.html', o: 'Organsko in plačano drug ob drugem ter vsota tega, kar se sešteva.' }
+  },
+  'youtube-epizode': {
+    organsko: { f: 'youtube-porocilo.html', o: 'Rezultati celih epizod na YouTubu.' },
+    placano: { f: 'porocilo-youtube-epizode-placano.html', o: 'Na tem kanalu plačanih oglasov ni bilo.' },
+    skupaj: { f: 'youtube-porocilo.html', o: 'Oglasov ni bilo, zato je skupaj enako organskim objavam.' }
+  },
+  'youtube-kratki': {
+    organsko: { f: 'porocilo-youtube-kratki-organsko.html', o: 'Kratki videi (Shorts): ogledi, čas gledanja, novi naročniki in prehodi na epizode.' },
+    placano: { f: 'porocilo-youtube-kratki-placano.html', o: 'Na tem kanalu plačanih oglasov ni bilo.' },
+    skupaj: { f: 'porocilo-youtube-kratki-skupaj.html', o: 'Oglasov ni bilo, zato je skupaj enako organskim objavam.' }
+  },
+  'tiktok': {
+    organsko: { f: 'porocilo-tiktok-organsko.html', o: 'TikTok @hostfulness: ogledi, sledilci, odziv in najbolj gledane objave.' },
+    placano: { f: 'porocilo-tiktok-placano.html', o: 'Na tem kanalu plačanih oglasov ni bilo.' },
+    skupaj: { f: 'porocilo-tiktok-skupaj.html', o: 'Oglasov ni bilo, zato je skupaj enako organskim objavam.' }
+  },
+  'x': {
+    organsko: { f: 'porocilo-x-organsko.html', o: 'X @hostfulness: javni števci objav.' },
+    placano: { f: 'porocilo-x-placano.html', o: 'Na tem kanalu plačanih oglasov ni bilo.' },
+    skupaj: { f: 'porocilo-x-skupaj.html', o: 'Oglasov ni bilo, zato je skupaj enako organskim objavam.' }
+  },
+  'spotify': {
+    organsko: { f: 'porocilo-spotify-organsko.html', o: 'Predvajanja in prenosi na vseh avdio platformah, sledilci in poslušalci na Spotifyju.' },
+    placano: { f: 'porocilo-spotify-placano.html', o: 'Na tem kanalu plačanih oglasov ni bilo.' },
+    skupaj: { f: 'porocilo-spotify-skupaj.html', o: 'Oglasov ni bilo, zato je skupaj enako organskim objavam.' }
+  },
+  'apple': {
+    organsko: { f: 'porocilo-apple-organsko.html', o: 'Za zdaj samo zgornja meja iz gostovanja podcasta; Applova lastna analitika še ni prebrana.' },
+    placano: { f: 'porocilo-apple-placano.html', o: 'Na tem kanalu plačanih oglasov ni bilo.' },
+    skupaj: { f: 'porocilo-apple-skupaj.html', o: 'Oglasov ni bilo, zato je skupaj enako organskim objavam.' }
+  }
+};
+// stara sidra (pred 10. 12. 2026) -> razdelek in pogled
+const STARA_SIDRA = { 'porocila-linkedin-oglasi': 'placano', 'porocila-youtube': 'organsko' };
+function svez(f) { const d = new Date(); return f + '?d=' + d.getFullYear() + (d.getMonth() + 101) + (d.getDate() + 100) + d.getHours(); }
+function nastaviPogled(sekcija, pogled, vNaslov) {
+  const def = (POROCILA[sekcija.dataset.kanal] || {})[pogled];
+  if (!def) return;
+  sekcija.dataset.pogled = pogled;
+  sekcija.querySelectorAll('.pogledi [data-pogled]').forEach(b => {
+    const on = b.dataset.pogled === pogled;
+    b.classList.toggle('aktiven', on);
+    b.setAttribute('aria-selected', on ? 'true' : 'false');
+  });
+  const okvir = sekcija.querySelector('.porocilo-okvir');
+  if (okvir.dataset.f !== def.f) { okvir.dataset.f = def.f; okvir.src = svez(def.f); }
+  const dod = sekcija.querySelector('.porocilo-okvir-dodatno');
+  if (dod) {
+    dod.hidden = !def.dodatno;
+    if (def.dodatno && dod.dataset.f !== def.dodatno) { dod.dataset.f = def.dodatno; dod.src = svez(def.dodatno); }
+  }
+  sekcija.querySelector('.pogled-opis').textContent = def.o;
+  sekcija.querySelector('.pogled-odpri').href = def.f;
+  if (vNaslov) history.replaceState(null, '', '?pogled=' + pogled + '#' + sekcija.id);
+  setTimeout(prilagodiVisino, 50);
+}
+const ciljSidra = location.hash ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
+const ciljSekcija = ciljSidra ? ciljSidra.closest('.section') : null;
+const zelenPogled = new URLSearchParams(location.search).get('pogled') || STARA_SIDRA[location.hash.slice(1)];
+document.querySelectorAll('.porocilo-kanal').forEach(sekcija => {
+  nastaviPogled(sekcija, (sekcija === ciljSekcija && POROCILA[sekcija.dataset.kanal][zelenPogled]) ? zelenPogled : 'organsko', false);
+  sekcija.querySelectorAll('.pogledi [data-pogled]').forEach(b => b.addEventListener('click', () => nastaviPogled(sekcija, b.dataset.pogled, true)));
+  const kopiraj = sekcija.querySelector('.pogled-kopiraj');
+  kopiraj.addEventListener('click', () => {
+    const url = new URL(sekcija.querySelector('.pogled-odpri').getAttribute('href'), location.href).href;
+    const potrdi = () => { kopiraj.textContent = 'Kopirano'; setTimeout(() => { kopiraj.textContent = 'Kopiraj povezavo'; }, 1800); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(potrdi, () => window.prompt('Povezava do pogleda:', url));
+    else window.prompt('Povezava do pogleda:', url);
+  });
+});
+// povezave v besedilu nacrta, ki vodijo na dolocen pogled: <a href="#porocila-linkedin" data-pogled="placano">
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[data-pogled][href^="#"]');
+  const cilj = a && document.getElementById(a.getAttribute('href').slice(1));
+  const sekcija = cilj && cilj.closest('.porocilo-kanal');
+  if (sekcija) nastaviPogled(sekcija, a.dataset.pogled, false);
+});
+// okvirji nad ciljem se nalozijo kasneje in premaknejo stran: se enkrat skoci na cilj
+if (ciljSidra && ciljSekcija && (ciljSekcija.classList.contains('porocilo-kanal') || ciljSekcija.id === 'strategija-instagram')) {
+  [700, 1800, 3200].forEach(ms => setTimeout(() => { if (!window.__rocnoDrsenje) ciljSidra.scrollIntoView(); }, ms));
+  ['wheel', 'touchstart', 'keydown'].forEach(ev => window.addEventListener(ev, () => { window.__rocnoDrsenje = true; }, { once: true, passive: true }));
+}
+
+// ---- Vgrajene strani (razdelki 22 do 31): visina po vsebini, sidra premikajo nacrt ----
+const vgrajene = [...document.querySelectorAll('iframe.porocilo-okvir, iframe.porocilo-okvir-dodatno, iframe.vgrajena')]
+  .map(okvir => ({ okvir, vsebina: okvir.dataset.vsebina || '.page' }));
 function prilagodiVisino() {
   vgrajene.forEach(({ okvir, vsebina }) => {
     try {
